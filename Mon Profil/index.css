@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, sans-serif; 
+    margin: 0;
+    padding: 0;
+}
+header{
+    background: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav{
+    text-align: center;
+    margin-top: 10px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+a:hover{ 
+    color: aquamarine;
+}
+.selected{
+    color: aquamarine;
+}
+section{
+    padding: 40px;
+    text-align: center;
+}
+#propos{
+    text-align: left;
+}
+#propos h2{
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 15px;
+}
+#propos p{
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+#projet ul{
+    list-style-type:none ;
+    padding: 0;
+}
+#projet li{
+    color: beige;
+    margin: 10px;
+    padding: 15px;
+    max-width: 600px;
+    border-radius: 5px;
+}
+#projet h2{
+    text-decoration: underline;
+    margin-bottom: 15px;
+    text-align: left;
+    margin-left: 15px;
+}
+#title{
+    text-decoration: underline;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 10px;
+}
+.social a{
+    color: aquamarine;
+    margin: 0 10px;
+    text-decoration: none;
+    margin-top: 16px;
+}.RI{
+    background-color: rgb(0, 13, 255);
+}
+.CSW{
+    background-color: blueviolet;
+}
+.IMV{
+    background-color:brown;
+}
+ .img{
+    text-align: center;
+    margin-top: 15px;
+}
